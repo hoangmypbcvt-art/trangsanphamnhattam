@@ -11,7 +11,7 @@ export async function GET(req: NextRequest) {
   const products = await prisma.product.findMany({
     where: {
       AND: [
-        q ? { name: { contains: q } } : {},
+        q ? { name: { contains: q, mode: "insensitive" } } : {},
         categorySlug ? { category: { slug: categorySlug } } : {},
       ],
     },
