@@ -37,7 +37,6 @@ export default function CartPage() {
                         fill
                         sizes="64px"
                         className="object-cover"
-                        unoptimized
                       />
                     )}
                   </div>

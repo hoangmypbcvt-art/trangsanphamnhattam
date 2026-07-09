@@ -91,7 +91,6 @@ export default function Catalog() {
                       fill
                       sizes="(max-width: 640px) 50vw, 25vw"
                       className="object-cover"
-                      unoptimized
                     />
                   ) : (
                     <div className="w-full h-full flex items-center justify-center text-neutral-300 text-sm">

@@ -17,7 +17,6 @@ export default function ProductGallery({ images, name }: { images: string[]; nam
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
             className="object-cover"
-            unoptimized
             priority
           />
         ) : (
@@ -37,7 +36,7 @@ export default function ProductGallery({ images, name }: { images: string[]; nam
                 i === active ? "border-neutral-900" : "border-transparent"
               }`}
             >
-              <Image src={src} alt={`${name} ${i + 1}`} fill sizes="80px" className="object-cover" unoptimized />
+              <Image src={src} alt={`${name} ${i + 1}`} fill sizes="80px" className="object-cover" />
             </button>
           ))}
         </div>

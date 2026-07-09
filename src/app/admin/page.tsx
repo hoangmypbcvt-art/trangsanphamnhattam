@@ -125,7 +125,6 @@ export default function AdminProductsPage() {
                           fill
                           sizes="40px"
                           className="object-cover"
-                          unoptimized
                         />
                       )}
                     </div>
