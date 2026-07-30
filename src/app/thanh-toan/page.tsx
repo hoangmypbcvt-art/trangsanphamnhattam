@@ -56,7 +56,7 @@ export default function CheckoutPage() {
 
   if (items.length === 0) {
     return (
-      <div className="min-h-screen bg-neutral-50">
+      <div className="min-h-screen bg-purple-50">
         <SiteHeader />
         <main className="max-w-4xl mx-auto px-4 py-8">
           <div className="bg-white rounded-xl shadow-sm p-8 text-center space-y-3">
@@ -72,7 +72,7 @@ export default function CheckoutPage() {
   }
 
   return (
-    <div className="min-h-screen bg-neutral-50">
+    <div className="min-h-screen bg-purple-50">
       <SiteHeader />
 
       <main className="max-w-4xl mx-auto px-4 py-8">

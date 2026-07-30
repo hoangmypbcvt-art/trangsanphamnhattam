@@ -23,7 +23,7 @@ export default async function OrderConfirmationPage({ params }: Params) {
   const status = order.status as OrderStatus;
 
   return (
-    <div className="min-h-screen bg-neutral-50">
+    <div className="min-h-screen bg-purple-50">
       <SiteHeader />
 
       <main className="max-w-2xl mx-auto px-4 py-8 space-y-6">

@@ -4,8 +4,8 @@ import { COMPANY_NAME } from "@/lib/contact";
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
   return (
-    <div className="min-h-screen bg-neutral-50">
-      <header className="bg-neutral-900 text-white">
+    <div className="min-h-screen bg-purple-50">
+      <header className="bg-purple-950 text-white">
         <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
           <Link href="/admin" className="font-bold text-lg">
             {COMPANY_NAME} · Quản trị
